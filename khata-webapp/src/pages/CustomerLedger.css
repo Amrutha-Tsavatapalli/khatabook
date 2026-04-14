@@ -1,0 +1,183 @@
+.ledger-header {
+  background-color: white;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.customer-details {
+  margin-bottom: 16px;
+}
+
+.customer-details .customer-name {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  color: #000;
+}
+
+.customer-details .customer-phone {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.balance-display {
+  text-align: center;
+  padding: 16px 0;
+}
+
+.balance-display .balance-amount {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.balance-display .balance-amount.positive {
+  color: #4caf50;
+}
+
+.balance-display .balance-amount.negative {
+  color: #f44336;
+}
+
+.balance-display .balance-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.ledger-content {
+  background-color: #f5f5f5;
+  padding-bottom: 80px;
+}
+
+.section-header {
+  padding: 16px 20px 8px;
+}
+
+.section-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.entries-list {
+  padding: 0 20px 20px;
+}
+
+.entry-card {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.entry-info {
+  flex: 1;
+}
+
+.entry-date {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.entry-type {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.entry-type.credit {
+  color: #4caf50;
+}
+
+.entry-type.debit {
+  color: #f44336;
+}
+
+.entry-payment {
+  font-size: 12px;
+  color: #999;
+  text-transform: capitalize;
+  margin-bottom: 4px;
+}
+
+.entry-notes {
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  margin-top: 8px;
+}
+
+.delete-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  padding: 4px 8px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.delete-button:hover {
+  opacity: 1;
+}
+
+.entry-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.entry-amount {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.entry-amount.credit {
+  color: #4caf50;
+}
+
+.entry-amount.debit {
+  color: #f44336;
+}
+
+.running-balance {
+  font-size: 14px;
+  color: #666;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.empty-subtext {
+  font-size: 14px;
+  color: #999;
+}
+
+.entry-split-indicator {
+  font-size: 13px;
+  color: #6200ee;
+  font-weight: 600;
+  margin: 6px 0;
+  padding: 6px 10px;
+  background-color: #f3e5f5;
+  border-radius: 4px;
+  display: inline-block;
+}

@@ -1,0 +1,252 @@
+.bank-content {
+  padding: 20px;
+  padding-bottom: 40px;
+}
+
+.search-section {
+  margin-bottom: 24px;
+}
+
+.bank-search-input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.bank-search-input:focus {
+  border-color: #6200ee;
+}
+
+.available-banks {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.banks-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  margin: 0 0 12px 0;
+}
+
+.bank-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bank-chip {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: white;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bank-chip:hover {
+  border-color: #6200ee;
+  color: #6200ee;
+}
+
+.bank-chip.active {
+  border-color: #6200ee;
+  background-color: #6200ee;
+  color: white;
+}
+
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.summary-label {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.summary-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.summary-value.credit {
+  color: #4caf50;
+}
+
+.summary-value.debit {
+  color: #f44336;
+}
+
+.transactions-list {
+  margin-top: 24px;
+}
+
+.list-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #333;
+}
+
+.transaction-card {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.transaction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.transaction-info {
+  flex: 1;
+}
+
+.customer-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.transaction-date {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.transaction-type {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.transaction-type.credit {
+  color: #4caf50;
+}
+
+.transaction-type.debit {
+  color: #f44336;
+}
+
+.bank-badge {
+  display: inline-block;
+  font-size: 13px;
+  color: #1976d2;
+  font-weight: 600;
+  padding: 4px 10px;
+  background-color: #e3f2fd;
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+.split-badge {
+  display: inline-block;
+  font-size: 12px;
+  color: #6200ee;
+  font-weight: 600;
+  padding: 4px 10px;
+  background-color: #f3e5f5;
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+.transaction-notes {
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+.transaction-amount {
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 12px;
+  white-space: nowrap;
+}
+
+.transaction-amount.credit {
+  color: #4caf50;
+}
+
+.transaction-amount.debit {
+  color: #f44336;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.empty-subtext {
+  font-size: 14px;
+  color: #999;
+}
+
+.info-message {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.info-message p {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.info-subtext {
+  font-size: 14px;
+  color: #999;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .summary-section {
+    grid-template-columns: 1fr;
+  }
+
+  .transaction-header {
+    flex-direction: column;
+  }
+
+  .transaction-amount {
+    margin-left: 0;
+    margin-top: 12px;
+    align-self: flex-start;
+  }
+}
